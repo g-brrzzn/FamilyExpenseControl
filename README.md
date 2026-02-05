@@ -1,4 +1,4 @@
-💰 FamilyExpenseControl
+💰 ExpenseControl
 =================
 
 > A Full Stack Household Expense Management System built with .NET 9 and React 19.
@@ -6,7 +6,7 @@
 📖 About
 --------
 
-**FamilyExpenseControl** is a technical assessment project designed to demonstrate Full Stack development capabilities. It provides a robust system for managing household finances, tracking expenses and incomes per person and category.
+**ExpenseControl** is a technical assessment project designed to demonstrate Full Stack development capabilities. It provides a robust system for managing household finances, tracking expenses and incomes per person and category.
 
 The project emphasizes **code quality, separation of concerns**, and strict adherence to **business rules**. It separates the backend (Web API) and frontend (SPA) into distinct layers, utilizing modern practices like Clean Architecture principles on the backend and Component-based architecture on the frontend.
 
