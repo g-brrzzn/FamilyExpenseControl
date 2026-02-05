@@ -37,7 +37,33 @@ bower_components
 # Compiled binary addons (https://nodejs.org/api/addons.html)
 build/Release
 
-# Dependency directories
+# --- .NET / C# ---
+# Build results
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Database (SQLite) - IMPORTANT: Do not commit the local DB
+*.db
+*.db-shm
+*.db-wal
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# --- Node.js / React (Frontend) ---
+# Dependencies
 node_modules/
 jspm_packages/
 
@@ -58,82 +84,58 @@ web_modules/
 
 # Optional REPL history
 .node_repl_history
+.pnp
+.pnp.js
 
-# Output of 'npm pack'
 *.tgz
+# Testing
+coverage/
 
 # Yarn Integrity file
 .yarn-integrity
+# Production build
+dist/
+build/
 
 # dotenv environment variable files
+# Env files (Environment variables often contain secrets)
 .env
-.env.*
-!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
-
-# Next.js build output
 .next
 out
-
-# Nuxt.js build / generate output
-.nuxt
-dist
-
-# Gatsby files
-.cache/
-# Comment in the public line in if your project uses Gatsby and not Next.js
-# https://nextjs.org/blog/next-9-1#public-directory-support
-# public
-
-# vuepress build output
-.vuepress/dist
-
-# vuepress v2.x temp and cache directory
 .temp
 .cache
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Sveltekit cache directory
-.svelte-kit/
+# --- Operating System ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# vitepress build output
-**/.vitepress/dist
+# Mac
+.DS_Store
 
-# vitepress cache directory
-**/.vitepress/cache
+# --- IDEs / Editors ---
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
 
-# Docusaurus cache and generated files
-.docusaurus
-
-# Serverless directories
-.serverless/
-
-# FuseBox cache
-.fusebox/
-
-# DynamoDB Local files
-.dynamodb/
-
-# Firebase cache directory
-.firebase/
-
-# TernJS port file
-.tern-port
-
-# Stores VSCode versions used for testing VSCode extensions
-.vscode-test
-
-# yarn v3
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
-
-# Vite logs files
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
+# JetBrains / Rider
+.idea/
+*.iws
+*.iml
+*.ipr

@@ -1,0 +1,17 @@
+{
+  "name": "expense-control-root",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "api": "dotnet run --project ExpenseControl.API",
+    "web": "npm run dev --prefix expense-control-web",
+    "dev": "concurrently -n \"API,WEB\" -c \"bgBlue.bold,bgGreen.bold\" \"npm:api\" \"npm:web\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
